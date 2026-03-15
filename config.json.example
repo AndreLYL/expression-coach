@@ -1,0 +1,18 @@
+{
+  "bitable": {
+    "enabled": false,
+    "app_token": "",
+    "practice_table_id": "",
+    "topics_table_id": ""
+  },
+  "whisper": {
+    "model": "large-v3",
+    "language": "zh"
+  },
+  "daily_tips": {
+    "enabled": false,
+    "cron_job_id": "",
+    "target": ""
+  },
+  "language": "zh"
+}
